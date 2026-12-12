@@ -1,16 +1,78 @@
-## Hi there 👋
+# Hi, I'm Mohamed Nady Mousa 👋
 
-<!--
-**MohamedNady235/MohamedNady235** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science & Artificial Intelligence Student | Aspiring Data Scientist
 
-Here are some ideas to get you started:
+I'm a third-year Computer Science and Artificial Intelligence student passionate about Data Science, Machine Learning, and Big Data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy solving problems, exploring data, and building practical projects that turn ideas into working solutions.
+
+---
+
+### 🚀 About Me
+
+- 🎓 Third-year Computer Science & AI student.
+- 📊 Interested in Data Science, Data Analytics, and Machine Learning.
+- 💻 Working with Python, SQL, C++, and Java.
+- ☁️ Exploring Big Data and Cloud Computing.
+- 📚 Continuously learning and developing my technical skills.
+- 🎯 Focused on building practical projects and growing as a technology professional.
+
+---
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+- Python
+- C++
+- Java
+- SQL
+
+**Data Science & Analytics**
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Excel
+- Power Query
+
+**Other Technologies**
+- HTML & CSS
+- Microsoft SQL Server
+- Git & GitHub
+- Big Data Fundamentals
+
+---
+
+### 💡 Featured Projects
+
+**Water Jug Problem Solver**
+
+An Artificial Intelligence project implementing search algorithms to solve the Water Jug Problem.
+
+- BFS & DFS
+- Iterative Deepening Search (IDS)
+- Uniform Cost Search (UCS)
+- Algorithm performance evaluation
+
+🔗 [View Project](https://github.com/MohamedNady235/Water-Jug-Problem-Solver)
+
+---
+
+### 🎓 Learning & Development
+
+- Data Analysis – NTI Digital Egypt Youth Initiative
+- Artificial Intelligence
+- Big Data Analytics
+- Algorithms & Problem Solving
+- Cloud Computing
+
+---
+
+### 🤝 Connect With Me
+
+- LinkedIn: [Mohamed Nady Mousa](https://www.linkedin.com/in/mohamed-nady-36449b381/)
+- GitHub: [@MohamedNady235](https://github.com/MohamedNady235)
+
+---
+
+*“Learning continuously. Building consistently. Growing beyond limits.”*
