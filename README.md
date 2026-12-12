@@ -76,3 +76,27 @@ An Artificial Intelligence project implementing search algorithms to solve the W
 ---
 
 *“Learning continuously. Building consistently. Growing beyond limits.”*
+
+
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=MohamedNady235&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedNady235&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MohamedNady235&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <i>Learning continuously. Building consistently. Growing beyond limits.</i>
+</p>
+
