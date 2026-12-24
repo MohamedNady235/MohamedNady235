@@ -1,102 +1,59 @@
-# Hi, I'm Mohamed Nady Mousa 👋
+# Mohamed Nady Mousa
 
-### Computer Science & Artificial Intelligence Student | Aspiring Data Scientist
+Computer Science and Artificial Intelligence student, third year. I work on data analysis and machine learning projects: cleaning and exploring a dataset, training and evaluating models, and writing up the results.
 
-I'm a third-year Computer Science and Artificial Intelligence student passionate about Data Science, Machine Learning, and Big Data.
-
-I enjoy solving problems, exploring data, and building practical projects that turn ideas into working solutions.
-
----
-
-### 🚀 About Me
-
-- 🎓 Third-year Computer Science & AI student.
-- 📊 Interested in Data Science, Data Analytics, and Machine Learning.
-- 💻 Working with Python, SQL, C++, and Java.
-- ☁️ Exploring Big Data and Cloud Computing.
-- 📚 Continuously learning and developing my technical skills.
-- 🎯 Focused on building practical projects and growing as a technology professional.
-
----
-
-### 🛠️ Technical Skills
-
-**Programming Languages**
-- Python
-- C++
-- Java
-- SQL
-
-**Data Science & Analytics**
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-learn
-- Excel
-- Power Query
-
-**Other Technologies**
-- HTML & CSS
-- Microsoft SQL Server
-- Git & GitHub
-- Big Data Fundamentals
-
----
-
-### 💡 Featured Projects
-
-**Water Jug Problem Solver**
-
-An Artificial Intelligence project implementing search algorithms to solve the Water Jug Problem.
-
-- BFS & DFS
-- Iterative Deepening Search (IDS)
-- Uniform Cost Search (UCS)
-- Algorithm performance evaluation
-
-🔗 [View Project](https://github.com/MohamedNady235/Water-Jug-Problem-Solver)
-
----
-
-### 🎓 Learning & Development
-
-- Data Analysis – NTI Digital Egypt Youth Initiative
-- Artificial Intelligence
-- Big Data Analytics
-- Algorithms & Problem Solving
-- Cloud Computing
-
----
-
-### 🤝 Connect With Me
-
-- LinkedIn: [Mohamed Nady Mousa](https://www.linkedin.com/in/mohamed-nady-36449b381/)
+- LinkedIn: [mohamed-nady-36449b381](https://www.linkedin.com/in/mohamed-nady-36449b381/)
 - GitHub: [@MohamedNady235](https://github.com/MohamedNady235)
 
----
+## About
 
-*“Learning continuously. Building consistently. Growing beyond limits.”*
+Third-year Computer Science and Artificial Intelligence student.
 
+Most of my work so far is end-to-end data projects: taking a raw dataset, cleaning and preparing it, building and comparing models, then documenting what the numbers actually say, including where the model fails. Each repository below has its report.
 
+Currently going deeper into big data processing with PySpark and into dashboarding with Power BI.
 
----
+## Skills
 
-## 📊 GitHub Statistics
+**Programming:** Python, SQL, C++, Java
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MohamedNady235&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedNady235&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+**Data analysis:** pandas, NumPy, Matplotlib, scikit-learn, Excel, Power Query
 
-## 🔥 Contribution Streak
+**Big data:** PySpark (RDD, DataFrame, Spark SQL), Spark MLlib
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MohamedNady235&theme=tokyonight&hide_border=true" />
-</p>
+**Other:** Microsoft SQL Server, Power BI, HTML and CSS, Git and GitHub
 
----
+## Projects
 
-<p align="center">
-  <i>Learning continuously. Building consistently. Growing beyond limits.</i>
-</p>
+### [Portuguese Student Performance Prediction](https://github.com/MohamedNady235/Portuguese-Student-Performance)
 
+Data mining on 374 student records to flag students at risk of failing. Previous and final grades (G1-G3) are removed from the inputs to avoid leakage, and five classifiers are compared with 5-fold cross-validation. Logistic regression performed best: macro F1 0.606, test ROC-AUC 0.841, and 83% recall on the failing class, which is the class that matters here because the dataset is imbalanced at 344 pass against 30 fail. The repository includes permutation importance, ROC curves, a decision-threshold trade-off analysis and the project presentation.
+
+`Python` `scikit-learn` `pandas` `Matplotlib`
+
+### [Adidas US Sales Analysis](https://github.com/MohamedNady235/Adidas-US-Sales-Analysis)
+
+Analysis of 9,644 US sales records, about $899.9M in total sales, using PySpark. The notebooks cover cleaning, RDD transformations, DataFrame aggregation, Spark SQL queries with window functions and ranking, and regression in Spark MLlib. Full written report included.
+
+`PySpark` `Spark SQL` `Spark MLlib` `pandas`
+
+### [Water Jug Problem Solver](https://github.com/MohamedNady235/Water-Jug-Problem-Solver)
+
+Water jug solver implementing Breadth-First Search, Depth-First Search, Iterative Deepening and Uniform Cost Search, with a Tkinter interface, water animation and a comparison of the four algorithms on expanded nodes, execution time, solution length and cost.
+
+`Python` `AI search` `Tkinter`
+
+### [CPU Scheduling Simulator](https://github.com/MohamedNady235/CPU-Scheduling-Simulator)
+
+First Come First Served scheduler in Python with a Tkinter interface and a Gantt chart. Reports completion, turnaround and waiting time per process, plus the averages and any CPU idle time.
+
+`Python` `Operating Systems` `Tkinter`
+
+## Learning
+
+- Data Analysis, NTI Digital Egypt Youth Initiative
+- Artificial Intelligence, Big Data Analytics, Algorithms and Problem Solving, Cloud Computing (coursework)
+
+## Contact
+
+LinkedIn is the fastest way to reach me: [Mohamed Nady Mousa](https://www.linkedin.com/in/mohamed-nady-36449b381/)
