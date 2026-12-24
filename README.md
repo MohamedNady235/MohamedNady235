@@ -2,6 +2,7 @@
 
 Computer Science and Artificial Intelligence student, third year. I work on data analysis and machine learning projects: cleaning and exploring a dataset, training and evaluating models, and writing up the results.
 
+- Portfolio: [mohamednady235.github.io](https://mohamednady235.github.io/)
 - LinkedIn: [mohamed-nady-36449b381](https://www.linkedin.com/in/mohamed-nady-36449b381/)
 - GitHub: [@MohamedNady235](https://github.com/MohamedNady235)
 
@@ -57,3 +58,5 @@ First Come First Served scheduler in Python with a Tkinter interface and a Gantt
 ## Contact
 
 LinkedIn is the fastest way to reach me: [Mohamed Nady Mousa](https://www.linkedin.com/in/mohamed-nady-36449b381/)
+
+Portfolio and project write-ups: [mohamednady235.github.io](https://mohamednady235.github.io/)
